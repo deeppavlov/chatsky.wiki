@@ -1,3 +1,3 @@
 Welcome to the Chatsky wiki!
 
-This wiki is for our development team. For user docs refer [here](https://deeppavlov.github.io/dialog_flow_framework/).
+This wiki is for our development team. For user docs refer [here](https://deeppavlov.github.io/chatsky/).
